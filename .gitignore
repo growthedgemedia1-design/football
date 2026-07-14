@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+# standalone artifact preview build output
+/preview/dist/
+
 # production
 /build
 
